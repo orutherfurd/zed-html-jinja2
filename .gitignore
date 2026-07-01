@@ -1,2 +1,6 @@
-grammars/
-*.wasm
+# Ignore Zed's per-install grammar cache, but keep the prebuilt wasm tracked so
+# a plain clone installs without compiling the grammar locally. Rebuild and
+# recommit grammars/htmljinja2.wasm whenever the grammar commit in
+# extension.toml changes (install/Rebuild in Zed regenerates it).
+grammars/*
+!grammars/htmljinja2.wasm
