@@ -1,0 +1,7 @@
+(jinja_output "{{" @open "}}" @close)
+(jinja_comment "{#" @open "#}" @close)
+(start_statement "jinja_statement_start" @open "jinja_statement_end" @close)
+(end_statement "jinja_statement_start" @open "jinja_statement_end" @close)
+(start_tag "<" @open ">" @close)
+(end_tag "</" @open ">" @close)
+(self_closing_tag "<" @open "/>" @close)

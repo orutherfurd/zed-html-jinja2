@@ -1,0 +1,12 @@
+<h1>{{ page.title | upper }}</h1>
+{% set total = items | length %}
+{% if user.is_admin and total > 0 %}
+  <p>{{ user.name | default("?") }} has {{ total }} items</p>
+{% endif %}
+% for item in items
+  <li>{{ item.id }}: {{ loop.index }}</li>
+% endfor
+## this is a line comment
+% if total
+  <span>{{ total }}</span>
+% endif

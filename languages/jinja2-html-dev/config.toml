@@ -1,0 +1,19 @@
+name = "HTML Jinja2"
+grammar = "htmljinja2"
+
+path_suffixes = ["html.jinja", "html.j2", "jinja", "jinja2", "j2"]
+first_line_pattern = "^\\s*\\{%-?\\s*(extends|block|set|macro|import|from|include)\\b"
+
+block_comment = ["{# ", " #}"]
+
+autoclose_before = "}])>\"'"
+word_characters = ["-"]
+
+brackets = [
+    { start = "{{", end = "}}", close = true, newline = false },
+    { start = "{%", end = "%}", close = true, newline = false },
+    { start = "{#", end = "#}", close = true, newline = false },
+    { start = "<", end = ">", close = true, newline = false },
+    { start = "\"", end = "\"", close = true, newline = false },
+    { start = "'", end = "'", close = true, newline = false },
+]
